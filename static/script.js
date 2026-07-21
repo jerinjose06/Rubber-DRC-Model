@@ -147,8 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
             
             // Adjust this based on your API response structure
             // e.g. { "drc": 35.2, "prediction": "35.2%" }
-            const drcValue = data.drc !== undefined ? data.drc : 
-                           (data.prediction !== undefined ? data.prediction : "Unknown");
+            const drcValue = data.drc_percentage !== undefined ? data.drc_percentage : "Unknown";
                            
             let displayValue = String(drcValue);
             if (!displayValue.includes('%') && !isNaN(parseFloat(displayValue))) {
