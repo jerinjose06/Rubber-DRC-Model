@@ -47,6 +47,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Handle Keyboard Upload
+    dropZone.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            if(e.target !== removeBtn && !removeBtn.contains(e.target)) {
+                fileInput.click();
+            }
+        }
+    });
+
     fileInput.addEventListener('change', function() {
         if (this.files && this.files[0]) {
             handleFile(this.files[0]);

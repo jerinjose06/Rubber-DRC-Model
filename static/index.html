@@ -23,7 +23,7 @@
         </header>
 
         <main>
-            <div class="upload-area" id="drop-zone">
+            <div class="upload-area" id="drop-zone" tabindex="0" role="button" aria-label="Image upload drop zone">
                 <input type="file" id="file-input" accept="image/*" hidden>
                 <div class="upload-content">
                     <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -35,7 +35,7 @@
                     <p class="upload-subtext">or click to browse</p>
                 </div>
                 <img id="image-preview" src="#" alt="Image Preview" style="display: none;">
-                <button type="button" id="remove-btn" class="remove-btn" style="display: none;">
+                <button type="button" id="remove-btn" class="remove-btn" style="display: none;" aria-label="Remove image">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="18" y1="6" x2="6" y2="18"></line>
                         <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -50,7 +50,7 @@
                 </button>
             </div>
 
-            <div id="result-area" class="result-area hidden">
+            <div id="result-area" class="result-area hidden" aria-live="polite">
                 <div class="result-card">
                     <h3>Prediction Result</h3>
                     <div class="result-value" id="prediction-value">--%</div>
@@ -58,7 +58,7 @@
                 </div>
             </div>
 
-            <div id="error-area" class="error-area hidden">
+            <div id="error-area" class="error-area hidden" aria-live="assertive">
                 <p id="error-message"></p>
             </div>
         </main>
