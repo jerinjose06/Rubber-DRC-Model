@@ -1,0 +1,42 @@
+# ==============================================================================
+# REQUIREMENTS FOR RUBBER DRC PREDICTION PROJECT
+# ==============================================================================
+
+# pip install -r requirements.txt
+# Core Deep Learning (PyTorch)
+# Note: For CUDA/GPU acceleration on Windows, it is recommended to install 
+# PyTorch first using the official index:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# ------------------------------------------------------------------------------
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ------------------------------------------------------------------------------
+# Data Processing & Machine Learning
+# ------------------------------------------------------------------------------
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+# ------------------------------------------------------------------------------
+# Image Processing & Background Removal
+# ------------------------------------------------------------------------------
+Pillow>=10.0.0
+rembg>=2.0.50
+
+# ------------------------------------------------------------------------------
+# Visualization
+# ------------------------------------------------------------------------------
+matplotlib>=3.7.0
+
+# ------------------------------------------------------------------------------
+# Verified Environment Versions (for reference or exact replication)
+# ------------------------------------------------------------------------------
+# torch==2.6.0+cu124
+# torchvision==0.21.0+cu124
+# numpy==1.26.4
+# pandas==2.2.2
+# scikit-learn==1.8.0
+# Pillow==12.1.1
+# rembg==2.0.75
+# matplotlib==3.10.8

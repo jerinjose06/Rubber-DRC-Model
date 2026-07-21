@@ -1,0 +1,25 @@
+======================================================
+  EVALUATION METRICS REPORT
+======================================================
+  Checkpoint         : best_drc_model_swa.pth
+  Split              : val
+  TTA Enabled        : True
+  Samples            : 29
+  MAE                : 3.3624  DRC units
+  RMSE               : 4.4965  DRC units
+  MSE                : 20.2188
+  R2                 : 0.8061
+  MAPE               : 4.72%
+  Bias (mean error)  : -0.5711
+  Std of errors      : 4.4601
+  Median abs error   : 2.4974
+  90th pct error     : 8.2854
+  95th pct error     : 9.8833
+------------------------------------------------------
+  ACCURACY BANDS
+  +/- 1.0 units       :  27.59%  #####
+  +/- 2.0 units       :  44.83%  ########
+  +/- 3.0 units       :  55.17%  ###########
+  +/- 5.0 units       :  75.86%  ###############
+  +/-10.0 units       :  96.55%  ###################
+======================================================
