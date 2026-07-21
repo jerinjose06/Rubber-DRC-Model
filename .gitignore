@@ -1,7 +1,6 @@
 *.docx
 *.pdf
 *.zip
-*.pth
 Dataset/
 latex_project/
 __pycache__/
